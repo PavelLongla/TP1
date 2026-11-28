@@ -4,6 +4,7 @@
 #include <vector>
 
 #include "date.h"
+#include "auteur.h"
 #include "emprunt.h"
 
 class Livre {
@@ -13,15 +14,17 @@ class Livre {
     std::string genre_ ;
     Date date_de_publication_ ;
     int ISBN_ ;
+    Auteur auteur_ ;
     std::vector <std::string> liste_emprunt_ ;
 
     public :
-    Livre(const std::string& titre, const std::string& langue, const std::string& genre, Date& date_de_publication, int ISBN);
+    Livre(const std::string& titre, const std::string& langue, const std::string& genre, Date& date_de_publication, int ISBN, Auteur& auteur);
     std::string titre() const ;
     std::string langue() const ;
     std::string genre() const ;
     Date dateDePublication() const ;
     int ISBN() const ;
+    Auteur auteur() const ;
 
     std::string description() const;
 
