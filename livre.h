@@ -5,7 +5,6 @@
 
 #include "date.h"
 #include "auteur.h"
-#include "emprunt.h"
 
 class Livre {
     private :
@@ -25,8 +24,11 @@ class Livre {
     Date dateDePublication() const ;
     int ISBN() const ;
     Auteur auteur() const ;
+    std::vector <std::string> listeEmprunt() const ;
 
-    std::string description() const;
+    std::string description() const ;
+    void updateListeEmprunt(std::string idlecteur) ;
+    std::string afficherListeEmprunt() const ;
 
 };
 
