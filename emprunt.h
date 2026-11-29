@@ -12,7 +12,7 @@ class Emprunt {
     std::string id_lecteur_ ;
 
     public :
-    Emprunt(Date& date_emprunt, Livre& livre, const std::string& id_lecteur);
+    Emprunt(Date& date_emprunt, Livre& livre, Lecteur& lecteur);
     Date dateEmprunt() const ;
     int ISBNLivre() const ;
     std::string idLecteur() const ;
