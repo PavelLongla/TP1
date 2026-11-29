@@ -3,7 +3,6 @@
 
 #include <string>
 #include <vector>
-#include "emprunt.h"
 
 class Lecteur {
     private :
@@ -17,6 +16,10 @@ class Lecteur {
     std::string id() const ;
     std::string nom() const ;
     std::string prenom() const ;
+    std::vector <int> listeISBN() const ;
+
+    void updateListeISBN(int ISBN_livre) ;
+    std::string afficherListeISBN() const ;
 };
 
 #endif
