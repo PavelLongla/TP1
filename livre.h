@@ -15,6 +15,8 @@ class Livre {
     int ISBN_ ;
     Auteur auteur_ ;
     std::vector <std::string> liste_emprunt_ ;
+    std::string id_emprunteur_ ;
+    bool est_disponible_ ;
 
     public :
     Livre(const std::string& titre, const std::string& langue, const std::string& genre, Date& date_de_publication, int ISBN, Auteur& auteur);
@@ -25,10 +27,17 @@ class Livre {
     int ISBN() const ;
     Auteur auteur() const ;
     std::vector <std::string> listeEmprunt() const ;
+    std::string idEmprunteur() const ;
+    bool estDisponible() const ;
 
     std::string description() const ;
     void updateListeEmprunt(std::string idlecteur) ;
     std::string afficherListeEmprunt() const ;
+    void updateIdEmprunteur(std::string id_E);
+    void resetIdEmprunteur() ;
+
+    void marquerEmprunter() ;
+    void marquerRendu() ;
 
 };
 
