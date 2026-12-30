@@ -28,10 +28,6 @@ std::vector <std::string> Livre::listeEmprunt() const { return liste_emprunt_ ;}
 std::string Livre::idEmprunteur() const { return id_emprunteur_ ;}
 bool Livre::estDisponible() const { return est_disponible_ ; }
 
-std::string Livre::description() const { 
-    return titre_ +" ( " + genre_ + " - "+ langue_ + " ) de " + auteur_.nom() +" "+ auteur_.prenom() +" publie le : "+ std::to_string(date_de_publication_.annee()) + "/" + std::to_string(date_de_publication_.mois()) + "/"+ std::to_string(date_de_publication_.jour());
- }
-
 void Livre::updateListeEmprunt(std::string idlecteur){
     liste_emprunt_.push_back(idlecteur);
 } 

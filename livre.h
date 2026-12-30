@@ -30,7 +30,6 @@ class Livre {
     std::string idEmprunteur() const ;
     bool estDisponible() const ;
 
-    std::string description() const ;
     void updateListeEmprunt(std::string idlecteur) ;
     std::string afficherListeEmprunt() const ;
     void updateIdEmprunteur(std::string id_E);
