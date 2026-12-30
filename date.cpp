@@ -37,3 +37,8 @@ void Date::updateMois(int new_mois) {
 void Date::updateAnnee(int new_annee) {
     annee_ = new_annee ;
 }
+
+std::ostream& operator<<(std::ostream& out, const Date& date){
+    out << date.jour() << "/" << date.mois() << "/" << date.annee() ;
+    return out ;
+}
