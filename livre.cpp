@@ -59,3 +59,8 @@ void Livre::marquerEmprunter() {
 void Livre::marquerRendu() {
     est_disponible_ = true ;
 }
+
+std::ostream& operator<<(std::ostream& out, const Livre& livre){
+    out << livre.titre() << " ecrit par " << livre.auteur().nom() << " " << livre.auteur().prenom() << " est un " << livre.genre() << " " << livre.langue() << " publie le " << livre.dateDePublication() << " | ISBN : " << livre.ISBN() ;
+    return out ;
+}

@@ -41,4 +41,6 @@ class Livre {
 
 };
 
+std::ostream& operator<<(std::ostream& out, const Livre& livre);
+
 #endif
