@@ -18,4 +18,7 @@ class Auteur {
     std::string prenom() const ;
     Date dateDeNaissance() const ;
 };
+
+std::ostream& operator<<(std::ostream& out, const Auteur& auteur);
+
 #endif

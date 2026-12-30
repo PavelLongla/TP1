@@ -16,3 +16,9 @@ std::string Auteur::nom() const { return nom_ ;}
 std::string Auteur::prenom() const { return prenom_ ;}
 Date Auteur::dateDeNaissance() const { return date_de_naissance_ ;}
 
+std::ostream& operator<<(std::ostream& out, const Auteur& auteur){
+    out << "ID: " << auteur.id() << ", " << auteur.nom() << " " << auteur.prenom() << " nee le " << auteur.dateDeNaissance() ;
+    return out ;
+}
+
+
