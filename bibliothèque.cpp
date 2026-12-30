@@ -82,3 +82,15 @@ bool Bibliotheque::restituerLivre(Lecteur& lecteurR ,Livre& livreR) {
     livreR.resetIdEmprunteur() ;
     return true ;
 }
+
+std::string Bibliotheque::rechercherLivreAuteur(const Auteur& auteur) {
+    
+    std::string textela = "" ;    
+    for ( const Livre& l : liste_livre_ ) {
+        if (l.auteur().id() == auteur.id()) {
+            textela += l.titre() + " | " ;
+        }
+
+    }
+    return textela ;
+}

@@ -30,6 +30,11 @@ class Bibliotheque {
 
     bool emprunterLivre(Lecteur& lecteur ,Livre& livre, Date& date) ;
     bool restituerLivre(Lecteur& lecteur ,Livre& livre) ;
+    
+    std::string rechercherLivreAuteur(const Auteur& auteur) ;
+
 
 };
+
+
 #endif
