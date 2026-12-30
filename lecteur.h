@@ -3,7 +3,7 @@
 
 #include <string>
 #include <vector>
-
+#include <ostream>
 class Lecteur {
     private :
     std::string id_ ;
@@ -21,5 +21,7 @@ class Lecteur {
     void updateListeISBN(int ISBN_livre) ;
     std::string afficherListeISBN() const ;
 };
+
+std::ostream& operator<<(std::ostream& out, const Lecteur& lecteur);
 
 #endif

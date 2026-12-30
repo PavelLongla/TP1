@@ -27,3 +27,8 @@ std::string Lecteur::afficherListeISBN() const {
     }
     return texte ;
 }
+
+std::ostream& operator<<(std::ostream& out, const Lecteur& lecteur){
+    out << "ID: " << lecteur.id() << ", Nom: " << lecteur.nom() << ", Prenom: " << lecteur.prenom() ;
+    return out ;
+}
